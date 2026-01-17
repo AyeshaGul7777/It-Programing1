@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+
+
+
+.section {
+  position: relative;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.image-box img {
+  width: 100%;
+  display: block;
+  border-radius: 5px;
+}
+
+.text-box {
+  position: absolute;
+  top: 20%;
+  right: 0;
+  width: 300px;
+  height: 240px;
+  background-color: #006bb3;
+  color: white;
+  padding: 20px;
+  border-radius: 4px;
+  margin-top: 50px;
+}
+
+.text-box h2 {
+  margin-top: 0;
+  font-weight: bold;
+}
+
+.text-box p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.read-more {
+  color: orange;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.section {
+  position: relative; /* ESSENTIAL to make absolute child work */
+  max-width: 800px;
+  margin: 20px auto;
+}
+
